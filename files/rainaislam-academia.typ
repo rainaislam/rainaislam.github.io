@@ -56,7 +56,7 @@
   [
     *Master of Science (M.Sc.), Biochemistry and Molecular Biology*\ 
     _(University of Dhaka)_\  
-    CGPA: 3.70 out of 4.00
+    CGPA: 3.88 out of 4.00 (WES Evaluation)
   ],
   [_Jan 2025 – Aug 2026_]
 )
@@ -65,7 +65,7 @@
   [
     *Bachelor of Science (B.Sc.), Biochemistry and Molecular Biology*\
     _(University of Dhaka)_ \ 
-    CGPA: 3.82 out of 4.00
+    CGPA: 3.96 out of 4.00 (WES Evaluation)
   ],
   [_2020 – 2024_]
 )
@@ -149,7 +149,7 @@ abstract to explain a complex molecular biology topic in an accessible storytell
 
   #section("SKILLS")
   - *Laboratory Skills:* DNA extraction, RNA extraction, NanoDrop UV spectrophotometry, PCR, Agarose gel electrophoresis, PCR-RFLP, RT-qPCR, SDS-PAGE, HPLC, TLC, Antibiotic Susceptibility test\
-  - *Bioinformatics Skills*: Primer design for PCR-RFLP, In silico SNP analysis, SNP functional annotation, RNA-seq data analysis, Molecular docking,Differential gene expression, Sequence alignment, Phylogenetic analysis, Post-translational modification prediction, Proteomic analysis
+  - *Bioinformatics Skills*: Primer design for PCR-RFLP, In silico SNP analysis, SNP functional annotation, RNA-seq data analysis, Molecular docking, Differential gene expression, Sequence alignment, Phylogenetic analysis, Post-translational modification prediction, Proteomic analysis
   - *Computational Tools & Software*: NCBI BLAST, Ensembl Genome Browser, UniProt, dbSNP, RegulomeDB, ExPaSy, MEGA, Primer3Plus, OligoAnalyzer, NEBcutter, UCSC in silico PCR, PyMOL, BIOVIA Discovery Studio, NetworkAnalyst, Chromeleon 6.8, BioRender
   - *Statistical Tools:* GraphPad Prism, SPSS, MS Excel
   - *Programming Language:* Python, R (basic)
@@ -202,7 +202,7 @@ abstract to explain a complex molecular biology topic in an accessible storytell
   columns: (1fr, 1fr),
   gutter: 16pt,
   [
-    *Dr.Md. Zakir Hossain Howlader, Professor*  #linebreak()
+    *Dr. Md. Zakir Hossain Howlader, Professor*  #linebreak()
     #text(size: 11pt,)[Department of Biochemistry and Molecular Biology #linebreak() University of Dhaka, Bangladesh ]  #linebreak()
     *Email:  #link("hhzakir@du.ac.bd", "hhzakir@du.ac.bd")*
   ],
