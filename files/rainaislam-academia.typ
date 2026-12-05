@@ -45,9 +45,10 @@
   = Raina Islam\
 
   #link("https://rainaislam.github.io/", "rainaislam.github.io") |
-  #link("https://www.linkedin.com/in/rainaislam577/", "linkedin.com/in/rainaislam577") |
-  #link("mailto:islamraina577@gmail.com", "islamraina577@gmail.com")
-  //| #link("tel:+16674310307", "+16674310307")
+  #link("https://www.linkedin.com/in/rainaislam577/", "LinkedIn") |
+   #link("https://scholar.google.com/citations?user=cNOm3vsAAAAJ&hl=en", "Google Scholar") |
+  #link(dest: mailto:islamraina577@gmail.com, "islamraina577@gmail.com") |
+  
 ]
 
 #v(4pt)
