@@ -204,11 +204,11 @@ abstract to explain a complex molecular biology topic in an accessible storytell
   [
     *Dr. Md. Zakir Hossain Howlader, Professor*  #linebreak()
     #text(size: 11pt,)[Department of Biochemistry and Molecular Biology #linebreak() University of Dhaka, Bangladesh ]  #linebreak()
-    *Email:  #link("hhzakir@du.ac.bd", "hhzakir@du.ac.bd")*
+    *Email:  #link("hhzakir@du.ac.bd", "hhzakir@du.ac.bd")* #linebreak() Master's Thesis Supervisor
   ],
   [
     *Dr. Zimam Mahmud, Associate Professor * #linebreak()
      #text(size: 11pt,)[Department of Biochemistry and Molecular Biology #linebreak() University of Dhaka, Bangladesh ]  #linebreak()
-    *Email:  #link("zimam@du.ac.bd", "zimam@du.ac.bd")*
+    *Email:  #link("zimam@du.ac.bd", "zimam@du.ac.bd")* #linebreak() Master's Thesis Co-Supervisor
   ]
   )
