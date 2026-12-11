@@ -209,6 +209,6 @@ abstract to explain a complex molecular biology topic in an accessible storytell
   [
     *Dr. Sonia Tamanna, Professor * #linebreak()
      #text(size: 11pt,)[Department of Biochemistry and Molecular Biology #linebreak() University of Dhaka, Bangladesh ]  #linebreak()
-    *Email:  #link("sonia@du.ac.bd", "zimam@du.ac.bd")* #linebreak() Master's Thesis Co-Supervisor
+    *Email:  #link("sonia@du.ac.bd", "sonia@du.ac.bd")* #linebreak() Master's Thesis Co-Supervisor
   ]
   )
