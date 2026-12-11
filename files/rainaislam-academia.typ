@@ -56,7 +56,7 @@
   [
     *Master of Science (M.Sc.), Biochemistry and Molecular Biology*\ 
     _(University of Dhaka)_\  
-    CGPA: 3.88 out of 4.00 (WES Evaluation)
+    CGPA: 3.70 out of 4.00
   ],
   [_Jan 2025 – Aug 2026_]
 )
@@ -65,7 +65,7 @@
   [
     *Bachelor of Science (B.Sc.), Biochemistry and Molecular Biology*\
     _(University of Dhaka)_ \ 
-    CGPA: 3.96 out of 4.00 (WES Evaluation)
+    CGPA: 3.82 out of 4.00
   ],
   [_2020 – 2024_]
 )
@@ -207,8 +207,8 @@ abstract to explain a complex molecular biology topic in an accessible storytell
     *Email:  #link("hhzakir@du.ac.bd", "hhzakir@du.ac.bd")* #linebreak() Master's Thesis Supervisor
   ],
   [
-    *Dr. Zimam Mahmud, Associate Professor * #linebreak()
+    *Dr. Sonia Tamanna, Professor * #linebreak()
      #text(size: 11pt,)[Department of Biochemistry and Molecular Biology #linebreak() University of Dhaka, Bangladesh ]  #linebreak()
-    *Email:  #link("zimam@du.ac.bd", "zimam@du.ac.bd")* #linebreak() Master's Thesis Co-Supervisor
+    *Email:  #link("sonia@du.ac.bd", "zimam@du.ac.bd")* #linebreak() Master's Thesis Co-Supervisor
   ]
   )
